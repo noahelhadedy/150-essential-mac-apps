@@ -116,6 +116,7 @@ The full list is also available as [`mac-apps-notion.csv`](mac-apps-notion.csv) 
 | 73 | [Heynote](https://heynote.com) | Open-source scratchpad for developers |
 | 74 | [Zotero](https://www.zotero.org) | Open-source reference manager |
 | 75 | [Calibre](https://calibre-ebook.com) | Open-source ebook management |
+| 153 | [ReMynd](https://remyndai.com) | macOS app with local photographic memory for you and your AI agents, with MCP |
 
 ## Tasks & Productivity
 
